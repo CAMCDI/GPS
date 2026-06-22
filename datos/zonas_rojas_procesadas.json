@@ -1,0 +1,72 @@
+[
+    {
+        "estado": "México",
+        "lat": 19.356,
+        "lng": -99.5308,
+        "radio_km": 15,
+        "total_delitos": 871069
+    },
+    {
+        "estado": "Guanajuato",
+        "lat": 21.019,
+        "lng": -101.2574,
+        "radio_km": 4.92,
+        "total_delitos": 245881
+    },
+    {
+        "estado": "Baja California",
+        "lat": 30.8406,
+        "lng": -115.2838,
+        "radio_km": 4.06,
+        "total_delitos": 203057
+    },
+    {
+        "estado": "Jalisco",
+        "lat": 20.6595,
+        "lng": -103.3496,
+        "radio_km": 4.05,
+        "total_delitos": 202380
+    },
+    {
+        "estado": "Ciudad de México",
+        "lat": 19.4326,
+        "lng": -99.1332,
+        "radio_km": 3.96,
+        "total_delitos": 197980
+    },
+    {
+        "estado": "Nuevo León",
+        "lat": 25.6866,
+        "lng": -100.3161,
+        "radio_km": 3.46,
+        "total_delitos": 172901
+    },
+    {
+        "estado": "Veracruz de Ignacio de la Llave",
+        "lat": 19.1738,
+        "lng": -96.1342,
+        "radio_km": 2.85,
+        "total_delitos": 142417
+    },
+    {
+        "estado": "Chihuahua",
+        "lat": 28.632,
+        "lng": -106.0691,
+        "radio_km": 2.63,
+        "total_delitos": 131407
+    },
+    {
+        "estado": "Michoacán de Ocampo",
+        "lat": 19.5665,
+        "lng": -101.7068,
+        "radio_km": 2.55,
+        "total_delitos": 127493
+    },
+    {
+        "estado": "Puebla",
+        "lat": 19.0414,
+        "lng": -98.2063,
+        "radio_km": 2.16,
+        "total_delitos": 107884
+    }
+]

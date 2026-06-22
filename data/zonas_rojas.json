@@ -1,0 +1,908 @@
+[
+  {
+    "id": "gro-acapulco-ciudad-renacimiento",
+    "name": "Ciudad Renacimiento",
+    "municipality": "Acapulco de Juarez",
+    "state": "Guerrero",
+    "risks": [
+      "Homicidio doloso",
+      "Extorsion",
+      "Control territorial",
+      "Robo con violencia"
+    ],
+    "description": "Homicidio doloso, Extorsion, Control territorial, Robo con violencia",
+    "lat": 16.8919,
+    "lng": -99.8239,
+    "radius_m": 1600.0
+  },
+  {
+    "id": "gro-acapulco-emiliano-zapata",
+    "name": "Emiliano Zapata",
+    "municipality": "Acapulco de Juarez",
+    "state": "Guerrero",
+    "risks": [
+      "Cobro de piso",
+      "Homicidios dolosos",
+      "Despojo de viviendas"
+    ],
+    "description": "Cobro de piso, Homicidios dolosos, Despojo de viviendas",
+    "lat": 16.8981,
+    "lng": -99.8339,
+    "radius_m": 1500.0
+  },
+  {
+    "id": "gro-acapulco-progreso",
+    "name": "Colonia Progreso",
+    "municipality": "Acapulco de Juarez",
+    "state": "Guerrero",
+    "risks": [
+      "Asalto a transeunte",
+      "Extorsion a comercios",
+      "Robo de vehiculos"
+    ],
+    "description": "Asalto a transeunte, Extorsion a comercios, Robo de vehiculos",
+    "lat": 16.8585,
+    "lng": -99.8955,
+    "radius_m": 1100.0
+  },
+  {
+    "id": "gro-acapulco-el-coloso",
+    "name": "El Coloso",
+    "municipality": "Acapulco de Juarez",
+    "state": "Guerrero",
+    "risks": [
+      "Control territorial",
+      "Narcomenudeo",
+      "Homicidios"
+    ],
+    "description": "Control territorial, Narcomenudeo, Homicidios",
+    "lat": 16.8333,
+    "lng": -99.8167,
+    "radius_m": 1400.0
+  },
+  {
+    "id": "gro-acapulco-la-laja",
+    "name": "La Laja",
+    "municipality": "Acapulco de Juarez",
+    "state": "Guerrero",
+    "risks": [
+      "Robo con violencia",
+      "Asaltos",
+      "Ejecuciones"
+    ],
+    "description": "Robo con violencia, Asaltos, Ejecuciones",
+    "lat": 16.8615,
+    "lng": -99.8851,
+    "radius_m": 1000.0
+  },
+  {
+    "id": "gro-acapulco-jardin-mangos",
+    "name": "Jardin Mangos",
+    "municipality": "Acapulco de Juarez",
+    "state": "Guerrero",
+    "risks": [
+      "Narcotrafico",
+      "Cobro de piso",
+      "Homicidios"
+    ],
+    "description": "Narcotrafico, Cobro de piso, Homicidios",
+    "lat": 16.8845,
+    "lng": -99.9575,
+    "radius_m": 1200.0
+  },
+  {
+    "id": "gro-acapulco-carabali",
+    "name": "Carabali",
+    "municipality": "Acapulco de Juarez",
+    "state": "Guerrero",
+    "risks": [
+      "Lesiones intencionales",
+      "Asaltos",
+      "Rinas"
+    ],
+    "description": "Lesiones intencionales, Asaltos, Rinas",
+    "lat": 16.8672,
+    "lng": -99.8992,
+    "radius_m": 900.0
+  },
+  {
+    "id": "gro-acapulco-centro",
+    "name": "Centro",
+    "municipality": "Acapulco de Juarez",
+    "state": "Guerrero",
+    "risks": [
+      "Homicidio doloso",
+      "Extorsion",
+      "Robo comercial"
+    ],
+    "description": "Homicidio doloso, Extorsion, Robo comercial",
+    "lat": 16.8494,
+    "lng": -99.9088,
+    "radius_m": 1000.0
+  },
+  {
+    "id": "gro-chilpancingo-los-angeles",
+    "name": "Los Angeles",
+    "municipality": "Chilpancingo de los Bravo",
+    "state": "Guerrero",
+    "risks": [
+      "Robo con violencia",
+      "Delincuencia organizada",
+      "Asaltos"
+    ],
+    "description": "Robo con violencia, Delincuencia organizada, Asaltos",
+    "lat": 17.5575,
+    "lng": -99.491,
+    "radius_m": 1100.0
+  },
+  {
+    "id": "gro-chilpancingo-obrera",
+    "name": "Colonia Obrera",
+    "municipality": "Chilpancingo de los Bravo",
+    "state": "Guerrero",
+    "risks": [
+      "Delincuencia comun",
+      "Robo a casa habitacion",
+      "Asaltos"
+    ],
+    "description": "Delincuencia comun, Robo a casa habitacion, Asaltos",
+    "lat": 17.562,
+    "lng": -99.5085,
+    "radius_m": 1050.0
+  },
+  {
+    "id": "gro-chilpancingo-pri",
+    "name": "Colonia del PRI",
+    "municipality": "Chilpancingo de los Bravo",
+    "state": "Guerrero",
+    "risks": [
+      "Robo de vehiculos",
+      "Asaltos",
+      "Violencia intrafamiliar"
+    ],
+    "description": "Robo de vehiculos, Asaltos, Violencia intrafamiliar",
+    "lat": 17.5455,
+    "lng": -99.518,
+    "radius_m": 1100.0
+  },
+  {
+    "id": "gro-chilpancingo-el-amate",
+    "name": "El Amate",
+    "municipality": "Chilpancingo de los Bravo",
+    "state": "Guerrero",
+    "risks": [
+      "Narcomenudeo",
+      "Homicidios dolosos",
+      "Violencia armada"
+    ],
+    "description": "Narcomenudeo, Homicidios dolosos, Violencia armada",
+    "lat": 17.578,
+    "lng": -99.502,
+    "radius_m": 1100.0
+  },
+  {
+    "id": "gro-iguala-san-jose",
+    "name": "Colonia San Jose",
+    "municipality": "Iguala de la Independencia",
+    "state": "Guerrero",
+    "risks": [
+      "Homicidios",
+      "Asaltos violentos",
+      "Cobro de piso"
+    ],
+    "description": "Homicidios, Asaltos violentos, Cobro de piso",
+    "lat": 18.3485,
+    "lng": -99.529,
+    "radius_m": 1100.0
+  },
+  {
+    "id": "gro-iguala-capire",
+    "name": "Colonia Capire",
+    "municipality": "Iguala de la Independencia",
+    "state": "Guerrero",
+    "risks": [
+      "Privacion ilegal de la libertad",
+      "Homicidios",
+      "Tortura"
+    ],
+    "description": "Privacion ilegal de la libertad, Homicidios, Tortura",
+    "lat": 18.337,
+    "lng": -99.544,
+    "radius_m": 1100.0
+  },
+  {
+    "id": "gro-iguala-centro",
+    "name": "Centro",
+    "municipality": "Iguala de la Independencia",
+    "state": "Guerrero",
+    "risks": [
+      "Ejecuciones de alto impacto",
+      "Extorsion",
+      "Cobro de piso"
+    ],
+    "description": "Ejecuciones de alto impacto, Extorsion, Cobro de piso",
+    "lat": 18.3435,
+    "lng": -99.5375,
+    "radius_m": 1000.0
+  },
+  {
+    "id": "gro-iguala-el-naranjo",
+    "name": "El Naranjo",
+    "municipality": "Iguala de la Independencia",
+    "state": "Guerrero",
+    "risks": [
+      "Hallazgo de cadaveres",
+      "Ejecuciones",
+      "Violencia armada"
+    ],
+    "description": "Hallazgo de cadaveres, Ejecuciones, Violencia armada",
+    "lat": 18.305,
+    "lng": -99.723,
+    "radius_m": 1500.0
+  },
+  {
+    "id": "mex-ecatepec-ciudad-cuauhtemoc",
+    "name": "Ciudad Cuauhtemoc",
+    "municipality": "Ecatepec de Morelos",
+    "state": "Estado de Mexico",
+    "risks": [
+      "Feminicidio",
+      "Narcomenudeo",
+      "Asalto a transporte publico"
+    ],
+    "description": "Feminicidio, Narcomenudeo, Asalto a transporte publico",
+    "lat": 19.605,
+    "lng": -99.006,
+    "radius_m": 1500.0
+  },
+  {
+    "id": "mex-ecatepec-jardines-morelos",
+    "name": "Jardines de Morelos",
+    "municipality": "Ecatepec de Morelos",
+    "state": "Estado de Mexico",
+    "risks": [
+      "Feminicidio",
+      "Robos violentos",
+      "Homicidio doloso"
+    ],
+    "description": "Feminicidio, Robos violentos, Homicidio doloso",
+    "lat": 19.596,
+    "lng": -99.015,
+    "radius_m": 1400.0
+  },
+  {
+    "id": "mex-ecatepec-las-americas",
+    "name": "Las Americas",
+    "municipality": "Ecatepec de Morelos",
+    "state": "Estado de Mexico",
+    "risks": [
+      "Robo de vehiculo",
+      "Asalto a transeunte",
+      "Robos comerciales"
+    ],
+    "description": "Robo de vehiculo, Asalto a transeunte, Robos comerciales",
+    "lat": 19.598,
+    "lng": -99.032,
+    "radius_m": 1300.0
+  },
+  {
+    "id": "mex-ecatepec-hank-gonzalez",
+    "name": "Hank Gonzalez",
+    "municipality": "Ecatepec de Morelos",
+    "state": "Estado de Mexico",
+    "risks": [
+      "Narcomenudeo",
+      "Homicidios",
+      "Asaltos violentos"
+    ],
+    "description": "Narcomenudeo, Homicidios, Asaltos violentos",
+    "lat": 19.551,
+    "lng": -99.055,
+    "radius_m": 1300.0
+  },
+  {
+    "id": "mex-ecatepec-chiconautla",
+    "name": "Santa Maria Chiconautla",
+    "municipality": "Ecatepec de Morelos",
+    "state": "Estado de Mexico",
+    "risks": [
+      "Homicidios",
+      "Asalto con violencia",
+      "Narcomenudeo"
+    ],
+    "description": "Homicidios, Asalto con violencia, Narcomenudeo",
+    "lat": 19.613,
+    "lng": -99.018,
+    "radius_m": 1400.0
+  },
+  {
+    "id": "mex-ecatepec-santa-clara",
+    "name": "Santa Clara",
+    "municipality": "Ecatepec de Morelos",
+    "state": "Estado de Mexico",
+    "risks": [
+      "Robo de vehiculos",
+      "Delincuencia comun",
+      "Asaltos"
+    ],
+    "description": "Robo de vehiculos, Delincuencia comun, Asaltos",
+    "lat": 19.563,
+    "lng": -99.066,
+    "radius_m": 1300.0
+  },
+  {
+    "id": "gua-celaya-san-miguel-octopan",
+    "name": "San Miguel Octopan",
+    "municipality": "Celaya",
+    "state": "Guanajuato",
+    "risks": [
+      "Ejecuciones",
+      "Extorsion",
+      "Delincuencia organizada"
+    ],
+    "description": "Ejecuciones, Extorsion, Delincuencia organizada",
+    "lat": 20.5741,
+    "lng": -100.7477,
+    "radius_m": 1700.0
+  },
+  {
+    "id": "gua-celaya-santa-rita",
+    "name": "Colonia Santa Rita",
+    "municipality": "Celaya",
+    "state": "Guanajuato",
+    "risks": [
+      "Homicidios dolosos",
+      "Ataques incendiarios",
+      "Extorsion"
+    ],
+    "description": "Homicidios dolosos, Ataques incendiarios, Extorsion",
+    "lat": 20.542,
+    "lng": -100.825,
+    "radius_m": 1300.0
+  },
+  {
+    "id": "gua-leon-brisas-campestre",
+    "name": "Brisas del Campestre",
+    "municipality": "Leon",
+    "state": "Guanajuato",
+    "risks": [
+      "Homicidios violentos",
+      "Narcomenudeo",
+      "Extorsion"
+    ],
+    "description": "Homicidios violentos, Narcomenudeo, Extorsion",
+    "lat": 21.165,
+    "lng": -101.761,
+    "radius_m": 1500.0
+  },
+  {
+    "id": "sin-culiacan-alturas-sur",
+    "name": "Alturas del Sur",
+    "municipality": "Culiacan",
+    "state": "Sinaloa",
+    "risks": [
+      "Homicidio",
+      "Violencia intrafamiliar",
+      "Robo a casa"
+    ],
+    "description": "Homicidio, Violencia intrafamiliar, Robo a casa",
+    "lat": 24.761,
+    "lng": -107.362,
+    "radius_m": 1500.0
+  },
+  {
+    "id": "sin-culiacan-centro",
+    "name": "Zona Centro",
+    "municipality": "Culiacan",
+    "state": "Sinaloa",
+    "risks": [
+      "Robo de vehiculos",
+      "Robo a comercio",
+      "Asaltos"
+    ],
+    "description": "Robo de vehiculos, Robo a comercio, Asaltos",
+    "lat": 24.808,
+    "lng": -107.394,
+    "radius_m": 1200.0
+  },
+  {
+    "id": "sin-culiacan-21-marzo",
+    "name": "Colonia 21 de Marzo",
+    "municipality": "Culiacan",
+    "state": "Sinaloa",
+    "risks": [
+      "Homicidios dolosos",
+      "Ataques directos",
+      "Balaceras"
+    ],
+    "description": "Homicidios dolosos, Ataques directos, Balaceras",
+    "lat": 24.781,
+    "lng": -107.368,
+    "radius_m": 1300.0
+  },
+  {
+    "id": "sin-culiacan-el-ranchito",
+    "name": "El Ranchito",
+    "municipality": "Culiacan",
+    "state": "Sinaloa",
+    "risks": [
+      "Abandono de cadaveres",
+      "Delincuencia organizada",
+      "Homicidios"
+    ],
+    "description": "Abandono de cadaveres, Delincuencia organizada, Homicidios",
+    "lat": 24.731,
+    "lng": -107.355,
+    "radius_m": 1600.0
+  },
+  {
+    "id": "sin-culiacan-barrancos",
+    "name": "Barrancos",
+    "municipality": "Culiacan",
+    "state": "Sinaloa",
+    "risks": [
+      "Robo a transeunte",
+      "Rina armada",
+      "Violencia familiar"
+    ],
+    "description": "Robo a transeunte, Rina armada, Violencia familiar",
+    "lat": 24.755,
+    "lng": -107.425,
+    "radius_m": 1500.0
+  },
+  {
+    "id": "bc-tijuana-camino-verde",
+    "name": "Camino Verde",
+    "municipality": "Tijuana",
+    "state": "Baja California",
+    "risks": [
+      "Homicidios",
+      "Balaceras",
+      "Ejecuciones"
+    ],
+    "description": "Homicidios, Balaceras, Ejecuciones",
+    "lat": 32.482,
+    "lng": -116.985,
+    "radius_m": 1500.0
+  },
+  {
+    "id": "bc-tijuana-centro",
+    "name": "Zona Centro",
+    "municipality": "Tijuana",
+    "state": "Baja California",
+    "risks": [
+      "Robo con violencia",
+      "Lesiones",
+      "Rina urbana"
+    ],
+    "description": "Robo con violencia, Lesiones, Rina urbana",
+    "lat": 32.533,
+    "lng": -117.038,
+    "radius_m": 1200.0
+  },
+  {
+    "id": "bc-tijuana-sanchez-taboada",
+    "name": "Sanchez Taboada",
+    "municipality": "Tijuana",
+    "state": "Baja California",
+    "risks": [
+      "Homicidio doloso",
+      "Extorsion",
+      "Control de territorio"
+    ],
+    "description": "Homicidio doloso, Extorsion, Control de territorio",
+    "lat": 32.468,
+    "lng": -116.982,
+    "radius_m": 1500.0
+  },
+  {
+    "id": "bc-tijuana-zona-norte",
+    "name": "Zona Norte",
+    "municipality": "Tijuana",
+    "state": "Baja California",
+    "risks": [
+      "Narcomenudeo",
+      "Balaceras diurnas",
+      "Homicidios"
+    ],
+    "description": "Narcomenudeo, Balaceras diurnas, Homicidios",
+    "lat": 32.537,
+    "lng": -117.042,
+    "radius_m": 1000.0
+  },
+  {
+    "id": "bc-tijuana-lomas-taurinas",
+    "name": "Lomas Taurinas",
+    "municipality": "Tijuana",
+    "state": "Baja California",
+    "risks": [
+      "Ejecuciones",
+      "Tiroteos",
+      "Delincuencia organizada"
+    ],
+    "description": "Ejecuciones, Tiroteos, Delincuencia organizada",
+    "lat": 32.529,
+    "lng": -117.001,
+    "radius_m": 1300.0
+  },
+  {
+    "id": "bc-tijuana-el-soler",
+    "name": "El Soler",
+    "municipality": "Tijuana",
+    "state": "Baja California",
+    "risks": [
+      "Disputas territoriales",
+      "Asaltos violentos",
+      "Cobro de piso"
+    ],
+    "description": "Disputas territoriales, Asaltos violentos, Cobro de piso",
+    "lat": 32.528,
+    "lng": -117.062,
+    "radius_m": 1300.0
+  },
+  {
+    "id": "pue-puebla-san-francisco-totimehuacan",
+    "name": "San Francisco Totimehuacan",
+    "municipality": "Puebla",
+    "state": "Puebla",
+    "risks": [
+      "Narcomenudeo",
+      "Robo violento",
+      "Asaltos a transporte"
+    ],
+    "description": "Narcomenudeo, Robo violento, Asaltos a transporte",
+    "lat": 18.965,
+    "lng": -98.158,
+    "radius_m": 1600.0
+  },
+  {
+    "id": "pue-puebla-lomas-5-mayo",
+    "name": "Lomas 5 de Mayo",
+    "municipality": "Puebla",
+    "state": "Puebla",
+    "risks": [
+      "Narcomenudeo",
+      "Ejecuciones por arma de fuego"
+    ],
+    "description": "Narcomenudeo, Ejecuciones por arma de fuego",
+    "lat": 19.052,
+    "lng": -98.168,
+    "radius_m": 1200.0
+  },
+  {
+    "id": "pue-puebla-san-pablo-xochimehuacan",
+    "name": "San Pablo Xochimehuacan",
+    "municipality": "Puebla",
+    "state": "Puebla",
+    "risks": [
+      "Hallazgo de cadaveres",
+      "Robo de combustible",
+      "Extorsion"
+    ],
+    "description": "Hallazgo de cadaveres, Robo de combustible, Extorsion",
+    "lat": 19.083,
+    "lng": -98.204,
+    "radius_m": 1500.0
+  },
+  {
+    "id": "pue-puebla-santa-cruz-buenavista",
+    "name": "Santa Cruz Buenavista",
+    "municipality": "Puebla",
+    "state": "Puebla",
+    "risks": [
+      "Robo a transeunte",
+      "Asaltos violentos",
+      "Robos comerciales"
+    ],
+    "description": "Robo a transeunte, Asaltos violentos, Robos comerciales",
+    "lat": 19.062,
+    "lng": -98.253,
+    "radius_m": 1200.0
+  },
+  {
+    "id": "manual-b81c8b47f397",
+    "name": "La Mora",
+    "municipality": "Atlacomulco de Fabela",
+    "state": "Estado de México",
+    "risks": [
+      "Robo"
+    ],
+    "description": "Robo",
+    "lat": 19.7940639,
+    "lng": -99.8791596,
+    "radius_m": 1000.0
+  },
+  {
+    "id": "auto-20ce4f91",
+    "name": "Querétaro",
+    "municipality": "Querétaro",
+    "state": "Querétaro",
+    "risks": [
+      "Alta incidencia delictiva detectada",
+      "Robo",
+      "Homicidio"
+    ],
+    "description": "Alta incidencia delictiva detectada, Robo, Homicidio",
+    "lat": 20.5922997,
+    "lng": -100.3917424,
+    "radius_m": 3000.0
+  },
+  {
+    "id": "auto-0059ca2a",
+    "name": "Cuauhtémoc",
+    "municipality": "Cuauhtémoc",
+    "state": "Ciudad de México",
+    "risks": [
+      "Alta incidencia delictiva detectada",
+      "Robo",
+      "Homicidio"
+    ],
+    "description": "Alta incidencia delictiva detectada, Robo, Homicidio",
+    "lat": 19.4326296,
+    "lng": -99.1331785,
+    "radius_m": 3000.0
+  },
+  {
+    "id": "auto-c78cbda8",
+    "name": "Guadalajara",
+    "municipality": "Guadalajara",
+    "state": "Jalisco",
+    "risks": [
+      "Alta incidencia delictiva detectada",
+      "Robo",
+      "Homicidio"
+    ],
+    "description": "Alta incidencia delictiva detectada, Robo, Homicidio",
+    "lat": 20.6720375,
+    "lng": -103.338396,
+    "radius_m": 3000.0
+  },
+  {
+    "id": "auto-d955cb4b",
+    "name": "León",
+    "municipality": "León",
+    "state": "Guanajuato",
+    "risks": [
+      "Alta incidencia delictiva detectada",
+      "Robo",
+      "Homicidio"
+    ],
+    "description": "Alta incidencia delictiva detectada, Robo, Homicidio",
+    "lat": 21.121965,
+    "lng": -101.6829766,
+    "radius_m": 3000.0
+  },
+  {
+    "id": "auto-cb4f8f6d",
+    "name": "Iztapalapa",
+    "municipality": "Iztapalapa",
+    "state": "Ciudad de México",
+    "risks": [
+      "Alta incidencia delictiva detectada",
+      "Robo",
+      "Homicidio"
+    ],
+    "description": "Alta incidencia delictiva detectada, Robo, Homicidio",
+    "lat": 19.3588629,
+    "lng": -99.0925404,
+    "radius_m": 3000.0
+  },
+  {
+    "id": "web-d23d9a25",
+    "name": "Fresnillo Centro",
+    "municipality": "Fresnillo",
+    "state": "Zacatecas",
+    "risks": [
+      "Crimen Organizado",
+      "Robo a Transporte",
+      "Extorsión",
+      "Alta Inseguridad"
+    ],
+    "description": "Crimen Organizado, Robo a Transporte, Extorsión, Alta Inseguridad",
+    "lat": 23.1811278,
+    "lng": -102.8729073,
+    "radius_m": 4000.0
+  },
+  {
+    "id": "web-ea1fa46b",
+    "name": "Villahermosa Centro",
+    "municipality": "Centro",
+    "state": "Tabasco",
+    "risks": [
+      "Crimen Organizado",
+      "Robo a Transporte",
+      "Extorsión",
+      "Alta Inseguridad"
+    ],
+    "description": "Crimen Organizado, Robo a Transporte, Extorsión, Alta Inseguridad",
+    "lat": 17.9884657,
+    "lng": -92.9366326,
+    "radius_m": 4000.0
+  },
+  {
+    "id": "web-8aa01ca7",
+    "name": "Uruapan",
+    "municipality": "Uruapan",
+    "state": "Michoacán",
+    "risks": [
+      "Crimen Organizado",
+      "Robo a Transporte",
+      "Extorsión",
+      "Alta Inseguridad"
+    ],
+    "description": "Crimen Organizado, Robo a Transporte, Extorsión, Alta Inseguridad",
+    "lat": 19.4147269,
+    "lng": -102.0522647,
+    "radius_m": 4000.0
+  },
+  {
+    "id": "web-43252741",
+    "name": "Naucalpan de Juárez",
+    "municipality": "Naucalpan",
+    "state": "Estado de México",
+    "risks": [
+      "Crimen Organizado",
+      "Robo a Transporte",
+      "Extorsión",
+      "Alta Inseguridad"
+    ],
+    "description": "Crimen Organizado, Robo a Transporte, Extorsión, Alta Inseguridad",
+    "lat": 19.4788356,
+    "lng": -99.2327986,
+    "radius_m": 4000.0
+  },
+  {
+    "id": "web-5399db1d",
+    "name": "Carretera Federal 57 (Tramo Peligroso)",
+    "municipality": "San Juan del Río",
+    "state": "Querétaro",
+    "risks": [
+      "Crimen Organizado",
+      "Robo a Transporte",
+      "Extorsión",
+      "Alta Inseguridad"
+    ],
+    "description": "Crimen Organizado, Robo a Transporte, Extorsión, Alta Inseguridad",
+    "lat": 20.3737884,
+    "lng": -99.9941455,
+    "radius_m": 4000.0
+  },
+  {
+    "id": "web-19c113d1",
+    "name": "Arco Norte (Tramo Peligroso)",
+    "municipality": "Tula de Allende",
+    "state": "Hidalgo",
+    "risks": [
+      "Crimen Organizado",
+      "Robo a Transporte",
+      "Extorsión",
+      "Alta Inseguridad"
+    ],
+    "description": "Crimen Organizado, Robo a Transporte, Extorsión, Alta Inseguridad",
+    "lat": 20.0810745,
+    "lng": -99.3395392,
+    "radius_m": 4000.0
+  },
+  {
+    "id": "web-53f71c74",
+    "name": "Autopista 150D Puebla-Córdoba",
+    "municipality": "Esperanza",
+    "state": "Puebla",
+    "risks": [
+      "Crimen Organizado",
+      "Robo a Transporte",
+      "Extorsión",
+      "Alta Inseguridad"
+    ],
+    "description": "Crimen Organizado, Robo a Transporte, Extorsión, Alta Inseguridad",
+    "lat": 18.8572371,
+    "lng": -97.3499292,
+    "radius_m": 4000.0
+  },
+  {
+    "id": "web-d003bd4c",
+    "name": "Carretera Matehuala-Monterrey",
+    "municipality": "Matehuala",
+    "state": "San Luis Potosí",
+    "risks": [
+      "Crimen Organizado",
+      "Robo a Transporte",
+      "Extorsión",
+      "Alta Inseguridad"
+    ],
+    "description": "Crimen Organizado, Robo a Transporte, Extorsión, Alta Inseguridad",
+    "lat": 23.5229037,
+    "lng": -100.604046,
+    "radius_m": 4000.0
+  },
+  {
+    "id": "hwy-0d9b136b",
+    "name": "San Martín Texmelucan (Autopista 150D)",
+    "municipality": "San Martín Texmelucan",
+    "state": "Puebla",
+    "risks": [
+      "Robo a transportista con violencia",
+      "Uso de Jammers",
+      "Crimen organizado"
+    ],
+    "description": "Robo a transportista con violencia, Uso de Jammers, Crimen organizado",
+    "lat": 19.2659835,
+    "lng": -98.424878,
+    "radius_m": 5000.0
+  },
+  {
+    "id": "hwy-13b8898f",
+    "name": "Amozoc (Autopista 150D)",
+    "municipality": "Amozoc",
+    "state": "Puebla",
+    "risks": [
+      "Robo a transportista con violencia",
+      "Uso de Jammers",
+      "Crimen organizado"
+    ],
+    "description": "Robo a transportista con violencia, Uso de Jammers, Crimen organizado",
+    "lat": 19.0637658,
+    "lng": -98.0443494,
+    "radius_m": 5000.0
+  },
+  {
+    "id": "hwy-bd947922",
+    "name": "Tepotzotlán (Carretera Federal 57)",
+    "municipality": "Tepotzotlán",
+    "state": "Estado de México",
+    "risks": [
+      "Robo a transportista con violencia",
+      "Uso de Jammers",
+      "Crimen organizado"
+    ],
+    "description": "Robo a transportista con violencia, Uso de Jammers, Crimen organizado",
+    "lat": 19.7173392,
+    "lng": -99.2230683,
+    "radius_m": 5000.0
+  },
+  {
+    "id": "hwy-aeed92ce",
+    "name": "Carretera Guadalajara-Lagos de Moreno",
+    "municipality": "Lagos de Moreno",
+    "state": "Jalisco",
+    "risks": [
+      "Robo a transportista con violencia",
+      "Uso de Jammers",
+      "Crimen organizado"
+    ],
+    "description": "Robo a transportista con violencia, Uso de Jammers, Crimen organizado",
+    "lat": 21.5330301,
+    "lng": -101.8199571,
+    "radius_m": 5000.0
+  },
+  {
+    "id": "hwy-9931748a",
+    "name": "Carretera Salamanca-Silao (Federal 45)",
+    "municipality": "Silao",
+    "state": "Guanajuato",
+    "risks": [
+      "Robo a transportista con violencia",
+      "Uso de Jammers",
+      "Crimen organizado"
+    ],
+    "description": "Robo a transportista con violencia, Uso de Jammers, Crimen organizado",
+    "lat": 20.9432447,
+    "lng": -101.4291951,
+    "radius_m": 5000.0
+  },
+  {
+    "id": "hwy-0045c951",
+    "name": "Tramo Veracruz-Orizaba",
+    "municipality": "Orizaba",
+    "state": "Veracruz",
+    "risks": [
+      "Robo a transportista con violencia",
+      "Uso de Jammers",
+      "Crimen organizado"
+    ],
+    "description": "Robo a transportista con violencia, Uso de Jammers, Crimen organizado",
+    "lat": 18.8592328,
+    "lng": -97.1106537,
+    "radius_m": 5000.0
+  }
+]
