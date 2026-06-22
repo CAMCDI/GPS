@@ -1,3 +1,11 @@
+---
+title: Rutas GPS
+emoji: 🚚
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+pinned: false
+---
 # GPS — Rutas seguras
 
 Aplicación web desarrollada con Flask, JavaScript y servicios de mapas para calcular recorridos, estimar combustible y peajes, mostrar únicamente las casetas asociadas al trayecto seleccionado y administrar zonas rojas.
