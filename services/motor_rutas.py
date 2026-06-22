@@ -91,9 +91,33 @@ def aplicar_dijkstra(grafo, origen, destino):
     return camino, distancias[destino]
 
 
+def ruta_atraviesa_usa(puntos):
+    """Modelo matemático vectorial para detectar si la ruta cruza a Estados Unidos."""
+    for lat, lng in puntos:
+        if lat > 32.72:
+            return True
+            
+        if lng < -106.53:
+            if lat > (-0.0713 * lng + 24.28):
+                return True
+        elif -106.53 <= lng < -104.0:
+            if lat > 31.8:
+                return True
+        elif -104.0 <= lng < -99.5:
+            if lat > 29.9:
+                return True
+        elif lng >= -99.5:
+            if lat > (-0.77 * lng - 48.9):
+                return True
+    return False
+
 def analizar_ruta(ruta):
     puntos = decodificar_polilinea(ruta.get("polyline", ""))
     if len(puntos) < 2:
+        return None
+        
+    # Filtro de frontera: Descartar rutas que crucen a EE.UU.
+    if ruta_atraviesa_usa(puntos):
         return None
 
     grafo, nodos = construir_grafo_cadena(puntos)
@@ -118,7 +142,7 @@ def seleccionar_mejor_ruta(rutas):
             candidatos.append((analisis["manhattan_distance_km"], indice, analisis))
 
     if not candidatos:
-        raise ValueError("Ninguna ruta contiene una polyline válida.")
+        raise ValueError("No hay rutas válidas terrestres exclusivas en México (las alternativas atraviesan EE. UU. o cruzan el mar).")
 
     _, indice, analisis = min(candidatos, key=lambda elemento: elemento[0])
     return {
