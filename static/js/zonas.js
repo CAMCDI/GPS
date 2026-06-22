@@ -61,23 +61,9 @@ function dibujarZonas() {
             strokeOpacity: 0.8,
             strokeWeight: 2,
         });
-        const marcador = new google.maps.Marker({
-            map: GPS.mapa,
-            position: posicion,
-            title: zona.name,
-            label: { text: "⚠️", fontSize: "14px" },
-            icon: {
-                path: google.maps.SymbolPath.CIRCLE,
-                fillColor: "#000000",
-                fillOpacity: 1,
-                strokeColor: "#ff0000",
-                strokeWeight: 2,
-                scale: 12,
-            },
-        });
-        marcador.addListener("click", () => abrirDialogoZona(zona));
+        
         circulo.addListener("click", () => abrirDialogoZona(zona));
-        GPS.capasZonas.push(circulo, marcador);
+        GPS.capasZonas.push(circulo);
     });
 }
 
