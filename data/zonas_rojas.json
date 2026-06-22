@@ -904,5 +904,101 @@
     "lat": 18.8592328,
     "lng": -97.1106537,
     "radius_m": 5000.0
+  },
+  {
+    "id": "norte-0d19f71e",
+    "name": "Autopista Urracas-Matamoros-Reynosa",
+    "municipality": "Reynosa",
+    "state": "Tamaulipas",
+    "risks": [
+      "Crimen organizado",
+      "Retenes falsos",
+      "Robo a transportista",
+      "Alta violencia armada"
+    ],
+    "description": "Una de las rutas fronterizas más peligrosas del norte, alta incidencia de asaltos y grupos armados.",
+    "lat": 26.0928368,
+    "lng": -98.2779499,
+    "radius_m": 8000.0
+  },
+  {
+    "id": "norte-d18e9057",
+    "name": "Carretera Matehuala - Monterrey",
+    "municipality": "Galeana",
+    "state": "Nuevo León",
+    "risks": [
+      "Crimen organizado",
+      "Retenes falsos",
+      "Robo a transportista",
+      "Alta violencia armada"
+    ],
+    "description": "Punto crítico recurrente de inseguridad para transportistas que viajan entre SLP y Nuevo León.",
+    "lat": 24.758306,
+    "lng": -100.3813513,
+    "radius_m": 8000.0
+  },
+  {
+    "id": "norte-4b04b804",
+    "name": "Carretera Zacatecas - Tlaltenango",
+    "municipality": "Tlaltenango",
+    "state": "Zacatecas",
+    "risks": [
+      "Crimen organizado",
+      "Retenes falsos",
+      "Robo a transportista",
+      "Alta violencia armada"
+    ],
+    "description": "Reportes históricos y recientes de asaltos, desapariciones y retenes falsos de grupos armados.",
+    "lat": 22.958525,
+    "lng": -102.6956257,
+    "radius_m": 8000.0
+  },
+  {
+    "id": "norte-80258d9e",
+    "name": "Carretera Federal 45 (Zacatecas-Fresnillo)",
+    "municipality": "Fresnillo",
+    "state": "Zacatecas",
+    "risks": [
+      "Crimen organizado",
+      "Retenes falsos",
+      "Robo a transportista",
+      "Alta violencia armada"
+    ],
+    "description": "Zona de alto riesgo por crimen organizado, quema de vehículos y bloqueos de vías logísticas.",
+    "lat": 23.1811278,
+    "lng": -102.8729073,
+    "radius_m": 8000.0
+  },
+  {
+    "id": "norte-b3fd9a8d",
+    "name": "Carretera Federal 15 (Ciudad Obregón - Guaymas)",
+    "municipality": "Cajeme",
+    "state": "Sonora",
+    "risks": [
+      "Crimen organizado",
+      "Retenes falsos",
+      "Robo a transportista",
+      "Alta violencia armada"
+    ],
+    "description": "Corredor logístico del pacífico con alta presencia de grupos delictivos y retenes ilegales nocturnos.",
+    "lat": 27.4846619,
+    "lng": -109.9337782,
+    "radius_m": 8000.0
+  },
+  {
+    "id": "norte-8e5848ea",
+    "name": "Carretera Federal 45 (Ahumada - Ciudad Juárez)",
+    "municipality": "Ahumada",
+    "state": "Chihuahua",
+    "risks": [
+      "Crimen organizado",
+      "Retenes falsos",
+      "Robo a transportista",
+      "Alta violencia armada"
+    ],
+    "description": "Vía crítica hacia la frontera norte con reportes de asaltos con violencia a transporte de carga.",
+    "lat": 30.5944711,
+    "lng": -106.5424543,
+    "radius_m": 8000.0
   }
 ]
