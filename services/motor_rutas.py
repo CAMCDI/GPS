@@ -116,9 +116,15 @@ def analizar_ruta(ruta):
     if len(puntos) < 2:
         return None
         
-    # Filtro de frontera: Descartar rutas que crucen a EE.UU.
-    if ruta_atraviesa_usa(puntos):
-        return None
+    origen_en_usa = ruta_atraviesa_usa([puntos[0]])
+    destino_en_usa = ruta_atraviesa_usa([puntos[-1]])
+    
+    # Filtro de frontera inteligente: 
+    # Solo prohibir cruzar a EE.UU. si el origen y el destino están dentro de México.
+    # Si el usuario explícitamente marcó un punto en EE.UU., permitir el cruce.
+    if not origen_en_usa and not destino_en_usa:
+        if ruta_atraviesa_usa(puntos):
+            return None
 
     grafo, nodos = construir_grafo_cadena(puntos)
     camino, distancia = aplicar_dijkstra(grafo, nodos[0], nodos[-1])
