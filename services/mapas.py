@@ -151,14 +151,21 @@ def _resumen_peajes(ruta):
 
 def _valores_vehiculo(tipo_vehiculo):
     solicitado = str(tipo_vehiculo or "GASOLINE").strip().upper()
-    if solicitado not in {"GASOLINE", "TRUCK"}:
-        raise ErrorGoogleMaps("El tipo de vehículo debe ser GASOLINE o TRUCK.")
+    if solicitado not in {"GASOLINE", "TRUCK", "TWO_WHEELER"}:
+        raise ErrorGoogleMaps("El tipo de vehículo debe ser GASOLINE, TRUCK o TWO_WHEELER.")
     return solicitado, "DIESEL" if solicitado == "TRUCK" else "GASOLINE"
 
 
 def calcular_rutas_google(origen, destino, tipo_vehiculo, clave_api, tiempo_espera=35):
     clave_api = _validar_clave(clave_api)
     tipo_solicitado, tipo_emision = _valores_vehiculo(tipo_vehiculo)
+
+    route_modifiers = {
+        "avoidTolls": False,
+        "avoidFerries": True,
+    }
+    if tipo_solicitado != "TWO_WHEELER":
+        route_modifiers["vehicleInfo"] = {"emissionType": tipo_emision}
 
     cuerpo = {
         "origin": {
@@ -171,7 +178,7 @@ def calcular_rutas_google(origen, destino, tipo_vehiculo, clave_api, tiempo_espe
                 "latLng": {"latitude": destino[0], "longitude": destino[1]}
             }
         },
-        "travelMode": "DRIVE",
+        "travelMode": "TWO_WHEELER" if tipo_solicitado == "TWO_WHEELER" else "DRIVE",
         "routingPreference": "TRAFFIC_AWARE",
         "computeAlternativeRoutes": True,
         "polylineQuality": "HIGH_QUALITY",
@@ -180,11 +187,7 @@ def calcular_rutas_google(origen, destino, tipo_vehiculo, clave_api, tiempo_espe
         "regionCode": "MX",
         "units": "METRIC",
         "extraComputations": ["TOLLS"],
-        "routeModifiers": {
-            "avoidTolls": False,
-            "avoidFerries": True,
-            "vehicleInfo": {"emissionType": tipo_emision},
-        },
+        "routeModifiers": route_modifiers,
     }
 
     respuesta = requests.post(
@@ -252,7 +255,7 @@ def calcular_viaje(
     destino,
     tipo_vehiculo,
     rendimiento_km_l,
-    precio_gasolina_mxn,
+    precio_combustible_mxn,
     clave_api,
     tiempo_espera,
     zonas,
@@ -281,7 +284,7 @@ def calcular_viaje(
 
     distancia_km = float(seleccionada.get("distance_km") or analisis_ruta["distance_km"])
     litros = distancia_km / rendimiento_km_l
-    costo_combustible = litros * precio_gasolina_mxn
+    costo_combustible = litros * precio_combustible_mxn
     costo_peajes = float(seleccionada.get("toll_cost", 0) or 0)
 
     return {
@@ -314,7 +317,7 @@ def calcular_viaje(
         "vehicle_type": seleccionada["vehicle_type"],
         "emission_type": seleccionada["emission_type"],
         "efficiency_km_l": round(rendimiento_km_l, 2),
-        "gas_price_mxn": round(precio_gasolina_mxn, 2),
+        "gas_price_mxn": round(precio_combustible_mxn, 2),
         "estimated_liters": round(litros, 2),
         "fuel_cost_mxn": round(costo_combustible, 2),
         "has_tolls": seleccionada["has_tolls"],

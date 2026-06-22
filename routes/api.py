@@ -45,18 +45,20 @@ def calcular_ruta_api():
 
     if not origen or not destino:
         return respuesta_error("Debes indicar un origen y un destino.")
-    if tipo_vehiculo not in {"GASOLINE", "TRUCK"}:
-        return respuesta_error("El tipo de vehículo debe ser GASOLINE o TRUCK.")
+    if tipo_vehiculo not in {"GASOLINE", "TRUCK", "TWO_WHEELER"}:
+        return respuesta_error("El tipo de vehículo debe ser GASOLINE, TRUCK o TWO_WHEELER.")
     if rendimiento <= 0 or rendimiento > 100:
         return respuesta_error("El rendimiento debe estar entre 0 y 100 km/l.")
 
     try:
+        precio_combustible = current_app.config["PRECIO_DIESEL_MXN"] if tipo_vehiculo == "TRUCK" else current_app.config["PRECIO_GASOLINA_MXN"]
+        
         resultado = calcular_viaje(
             origen=origen,
             destino=destino,
             tipo_vehiculo=tipo_vehiculo,
             rendimiento_km_l=rendimiento,
-            precio_gasolina_mxn=current_app.config["PRECIO_GASOLINA_MXN"],
+            precio_combustible_mxn=precio_combustible,
             clave_api=current_app.config["CLAVE_API_GOOGLE"],
             tiempo_espera=current_app.config["TIEMPO_ESPERA_GOOGLE_SEGUNDOS"],
             zonas=listar_zonas(current_app.config["ARCHIVO_ZONAS"]),
