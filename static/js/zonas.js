@@ -65,7 +65,7 @@ function dibujarZonas() {
             map: GPS.mapa,
             position: posicion,
             title: zona.name,
-            label: { text: "☠", color: "white", fontSize: "14px" },
+            label: { text: "⚠️", fontSize: "14px" },
             icon: {
                 path: google.maps.SymbolPath.CIRCLE,
                 fillColor: "#000000",
